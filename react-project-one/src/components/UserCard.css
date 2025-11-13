@@ -1,0 +1,18 @@
+.User-Container{
+   background-color: bisque; 
+   padding: 10px;
+   color: black;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   gap: 1.5rem;
+   align-items: center;
+   margin: 1rem;
+} 
+#User-Image{
+    height:100px;  
+    border-radius: 50%;
+    width: 100px;
+    
+   
+}
